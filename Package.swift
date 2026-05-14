@@ -14,7 +14,6 @@ let package = Package(
             cSettings: [
                 .define("USE_ENCRYPTION"),
                 .headerSearchPath("include"),
-                .unsafeFlags(["-w"]),
             ]
         ),
     ]
