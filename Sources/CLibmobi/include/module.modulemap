@@ -1,0 +1,4 @@
+module CLibmobi {
+    header "mobi.h"
+    export *
+}
